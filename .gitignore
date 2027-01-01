@@ -13,3 +13,7 @@ pnpm-debug.log*
 .next
 .vercel
 *.tsbuildinfo
+
+# OpenNext / Cloudflare
+.open-next
+.dev.vars
