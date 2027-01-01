@@ -36,9 +36,21 @@ Open http://localhost:3000.
 npm run dev       # Local development
 npm run lint      # ESLint
 npm run typecheck # TypeScript validation
-npm run build     # Production build
+npm run build     # Build for Cloudflare Workers (OpenNext)
+npm run build:next # Plain Next.js production build
 npm run start     # Run production server
 ```
+
+> `npm run build` runs OpenNext, which in turn calls `npm run build:next` to build Next.js. Keep those two scripts separate to avoid recursion.
+
+## Deployment (Cloudflare Workers)
+
+Cloudflare Workers Builds settings:
+
+- Build command: `npm run build`
+- Deploy command: `npx opennextjs-cloudflare deploy`
+
+For CLI deployment, run `npm run deploy`.
 
 ## Deployment (Vercel)
 
