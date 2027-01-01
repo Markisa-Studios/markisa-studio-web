@@ -37,8 +37,8 @@ export default function SiteFooter() {
           </nav>
         </div>
 
-        <div className="mt-16 border-t border-border/50 pt-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 text-[11px] text-muted">
-          <span>© {new Date().getFullYear()} Markisa Studio</span>
+        <div className="mt-16 border-t border-border/50 pt-8 flex flex-col sm:flex-row sm:flex-wrap sm:items-center sm:justify-between gap-4 text-[11px] text-muted">
+          <span>{`© ${new Date().getFullYear()} Markisa Studio · SSM ${siteConfig.registration.ssm} (${siteConfig.registration.oldNumber})`}</span>
           <span>{siteConfig.tagline}</span>
         </div>
       </div>

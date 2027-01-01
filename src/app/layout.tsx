@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
+import { siteConfig } from "@/config/site";
 import { inter, jetBrainsMono, spaceGrotesk } from "@/lib/fonts";
 import { SiteHeader } from "@/components/layout/site-header";
 import SiteFooter from "@/components/layout/site-footer";
@@ -57,6 +58,11 @@ export default function RootLayout({ children }: Readonly<{ children: ReactNode 
     url: "https://markisa.app",
     description:
       "An independent software and product studio building thoughtful digital solutions and developing products of our own.",
+    identifier: {
+      "@type": "PropertyValue",
+      name: "SSM Registration Number",
+      value: siteConfig.registration.ssm,
+    },
   };
 
   return (

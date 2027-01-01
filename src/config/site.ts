@@ -7,6 +7,10 @@ export const siteConfig = {
     "An independent software and product studio building thoughtful digital solutions and developing products of our own.",
   url: "https://markisa.app",
   ogImage: "/images/og.png",
+  registration: {
+    ssm: "202603329684",
+    oldNumber: "RA0142356-P",
+  },
   links: {
     email: "mailto:hello@markisa.app",
   },

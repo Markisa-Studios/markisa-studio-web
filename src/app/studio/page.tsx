@@ -1,3 +1,4 @@
+import { siteConfig } from "@/config/site";
 import { Container, SectionLabel, SectionHeading } from "@/components/ui/section";
 
 export const metadata = {
@@ -16,6 +17,9 @@ export default function StudioPage() {
             Markisa Studio is an independent software and product studio that partners
             with businesses to build thoughtful digital solutions while developing and
             growing products of its own.
+          </p>
+          <p className="mt-8 text-xs text-muted">
+            {`Registered company number: SSM ${siteConfig.registration.ssm} (${siteConfig.registration.oldNumber})`}
           </p>
         </Container>
       </section>
