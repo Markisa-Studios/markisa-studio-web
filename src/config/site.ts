@@ -6,7 +6,7 @@ export const siteConfig = {
   description:
     "An independent software and product studio building thoughtful digital solutions and developing products of our own.",
   url: "https://markisa.app",
-  ogImage: "/images/og.jpg",
+  ogImage: "/images/og.png",
   links: {
     email: "mailto:hello@markisa.app",
   },

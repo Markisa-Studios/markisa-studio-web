@@ -14,6 +14,15 @@ export const metadata: Metadata = {
   description:
     "An independent software and product studio building thoughtful digital solutions and developing products of our own.",
   alternates: { canonical: "/" },
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/icons/favicon-32x32.png", sizes: "32x32", type: "image/png" },
+      { url: "/icons/favicon-16x16.png", sizes: "16x16", type: "image/png" },
+      { url: "/logo/logo.svg", type: "image/svg+xml" },
+    ],
+    apple: [{ url: "/icons/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
+  },
   openGraph: {
     type: "website",
     url: "https://markisa.app",
@@ -21,6 +30,22 @@ export const metadata: Metadata = {
     title: "Markisa Studio — Software grown with care.",
     description:
       "An independent software and product studio building thoughtful digital solutions and developing products of our own.",
+    images: [
+      {
+        url: "/images/og.png",
+        width: 1200,
+        height: 630,
+        type: "image/png",
+        alt: "Markisa Studio — Software grown with care.",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Markisa Studio — Software grown with care.",
+    description:
+      "An independent software and product studio building thoughtful digital solutions and developing products of our own.",
+    images: ["/images/og.png"],
   },
 };
 
